@@ -16,8 +16,7 @@
 ## 02/01/2022
 
 ### première visualisation du bar chart:
-![](https://1drv.ms/u/s!Ai4AYAonKJJegbtqKkuOTFWHpbaL5A?e=tuazWh)
-
+![](https://sat02pap002files.storage.live.com/y4phAkyCObrjwYabGSxLnrKrDNjYf_E8DjjRyRPFOQ6xzzafXpdcFlr7w76-CSAJSbpkmSyznqC8nGXKYA2vProfbN1vZ1cBQrpCjNcITJ3gWiNyhDU48x8PrwBUG6vZRkFBjK4ffTFGCZkrIlCNM7JmhrG86lnYyrZz-CMP4mRSgLl6aHTtV2r9DXnee7C9OslPnCBU2rUaqG3cBuvsdDzMWM4VmXz1K-NeU6LPoBw2lk/viz1.PNG?psid=1&width=1002&height=488)
 ## 03/01/2022~06/01/2022
 
 ### Deuxième visualisation
