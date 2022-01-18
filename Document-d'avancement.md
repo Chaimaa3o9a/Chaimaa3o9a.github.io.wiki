@@ -24,7 +24,7 @@
 
 ## 06/01/2022~08/01/2022
 
-### Troisième et quatrième visualisation$
+### Troisième et début de préparation de la quatrième visualisation.
 
 ![](https://github.com/Chaimaa3o9a/Chaimaa3o9a.github.io/blob/main/viz3.PNG?raw=true)
 ## 10/01/2022
