@@ -16,7 +16,8 @@
 ## 02/01/2022
 
 ### première visualisation du bar chart:
-![](https://1drv.ms/u/s!Ai4AYAonKJJegbtqKkuOTFWHpbaL5A?e=fazytM)
+![](https://1drv.ms/u/s!Ai4AYAonKJJegbtqKkuOTFWHpbaL5A?e=tuazWh)
+
 ## 03/01/2022~06/01/2022
 
 ### Deuxième visualisation
@@ -25,7 +26,7 @@
 
 ### Troisième et quatrième visualisation
 
-##10/01/2022
+## 10/01/2022
 
 ### Intégration des visualisations dans un site web.
 
